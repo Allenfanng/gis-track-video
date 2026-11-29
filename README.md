@@ -25,9 +25,9 @@
 
 ## 展示案例 · 新疆阿勒泰 Day 5 白哈巴
 
-<video src="assets/demo_baihaba_1080p.mp4" controls muted loop playsinline width="86%" poster="assets/demo_baihaba_poster.jpg"></video>
+<img src="assets/demo_baihaba_preview.gif" width="86%" alt="GIS 轨迹 3D 地形动画预览"></img>
 
-<sub>▲ 241 帧 / 8 秒环绕镜头，4K 渲染直出 ｜ <a href="https://github.com/Allenfanng/gis-track-video/releases/download/v1.0.0/day5_baihaba_3d_4k.mp4">⬇ 下载 4K 原片（Release）</a></sub>
+<sub>▲ 241 帧 / 8 秒环绕镜头，4K 渲染直出 ｜ <a href="https://github.com/Allenfanng/gis-track-video/blob/main/assets/demo_baihaba_1080p.mp4">▶ 播放 1080p 完整版</a> · <a href="https://github.com/Allenfanng/gis-track-video/releases/download/v1.0.0/day5_baihaba_3d_4k.mp4">⬇ 下载 4K 原片（Release）</a></sub>
 
 <br><br>
 
@@ -159,9 +159,10 @@ gis-track-video/
 ├── example/
 │   └── day5_baihaba.kml       # Day 5 白哈巴真实轨迹（两步路导出），可直接复现案例
 └── assets/
-    ├── demo_baihaba_1080p.mp4 # 展示视频（1080p 预览，4K 原片在 Release）
-    ├── demo_baihaba_poster.jpg # 案例海报帧
-    └── demo_baihaba_still.jpg  # 案例过程帧
+    ├── demo_baihaba_preview.gif # README 内嵌动图（自动播放）
+    ├── demo_baihaba_1080p.mp4   # 展示视频（1080p 预览，4K 原片在 Release）
+    ├── demo_baihaba_poster.jpg  # 案例海报帧
+    └── demo_baihaba_still.jpg   # 案例过程帧
 ```
 
 ## 起源

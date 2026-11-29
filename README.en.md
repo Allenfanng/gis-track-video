@@ -23,9 +23,9 @@ Turn a GPS track (**GPX / KML** — exports from 两步路 (2bulu), Strava, Garm
 
 ## Showcase · Day 5, Kanas → Baihaba, Altay, Xinjiang
 
-<video src="assets/demo_baihaba_1080p.mp4" controls muted loop playsinline width="86%" poster="assets/demo_baihaba_poster.jpg"></video>
+<img src="assets/demo_baihaba_preview.gif" width="86%" alt="GIS track 3D terrain animation preview"></img>
 
-<sub>▲ 241 frames / 8-second orbit shot, rendered natively in 4K ｜ <a href="https://github.com/Allenfanng/gis-track-video/releases/download/v1.0.0/day5_baihaba_3d_4k.mp4">⬇ Download the 4K original (Release)</a></sub>
+<sub>▲ 241 frames / 8-second orbit shot, rendered natively in 4K ｜ <a href="https://github.com/Allenfanng/gis-track-video/blob/main/assets/demo_baihaba_1080p.mp4">▶ Play the full 1080p</a> · <a href="https://github.com/Allenfanng/gis-track-video/releases/download/v1.0.0/day5_baihaba_3d_4k.mp4">⬇ Download the 4K original (Release)</a></sub>
 
 <br><br>
 
@@ -157,9 +157,10 @@ gis-track-video/
 ├── example/
 │   └── day5_baihaba.kml       # Day 5 real track (2bulu export), ready to reproduce
 └── assets/
-    ├── demo_baihaba_1080p.mp4 # Showcase video (1080p preview; 4K original on Releases)
-    ├── demo_baihaba_poster.jpg # Showcase poster frame
-    └── demo_baihaba_still.jpg  # Showcase process still
+    ├── demo_baihaba_preview.gif # README inline animation (autoplay)
+    ├── demo_baihaba_1080p.mp4   # Showcase video (1080p preview; 4K original on Releases)
+    ├── demo_baihaba_poster.jpg  # Showcase poster frame
+    └── demo_baihaba_still.jpg   # Showcase process still
 ```
 
 ## Origin Story
