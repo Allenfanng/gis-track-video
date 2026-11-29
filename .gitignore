@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Pipeline run artifacts (local data workdir / render output)
+work/
+output/
+frames_*/
+*.blend
+*.blend1
+
+# OS junk
+.DS_Store
+Thumbs.db
